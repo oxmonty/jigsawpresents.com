@@ -1,8 +1,12 @@
 @import 'tailwindcss';
 
 :root {
-	--paper: #fafafa;
-	--ink: #0a0a0a;
+	--paper: #ffffff;
+	--ink: #000000;
+	--ink-muted: #4d4d4f;
+	--band: #fafafa;
+	--rule: #f4f4f4;
+	--rule-strong: #e5e7eb;
 }
 
 @theme inline {
@@ -18,9 +22,12 @@
 
 	--color-paper: var(--paper);
 	--color-ink: var(--ink);
+	--color-ink-muted: var(--ink-muted);
+	--color-band: var(--band);
+	--color-rule: var(--rule);
+	--color-rule-strong: var(--rule-strong);
 }
 
 html {
-	font-size: 19px;
 	-webkit-font-smoothing: antialiased;
 }
