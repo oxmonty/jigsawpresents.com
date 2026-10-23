@@ -1,5 +1,7 @@
 <script lang="ts">
+	import { resolve } from '$app/paths';
 	import ContributorCard from '#lib/components/contributor-card.svelte';
+	import EpisodeRow from '#lib/components/episode-row.svelte';
 	import { site } from '#lib/site.js';
 </script>
 
@@ -27,7 +29,7 @@
 			<h1 class="block px-5 pt-4 text-center text-4xl tracking-tight md:hidden">{site.name}</h1>
 			<div class="px-5 py-5 md:px-0 md:pb-0">
 				<p>{site.description}</p>
-				<p class="mt-5 text-sm text-ink-muted">Launching 2027 &bull; YouTube</p>
+				<p class="mt-5 text-sm text-ink-muted">Since 2026 &bull; {site.episodes.length} episodes</p>
 			</div>
 		</div>
 	</div>
@@ -39,9 +41,19 @@
 		>
 			<section>
 				<h2 class="text-xl font-semibold md:text-2xl">Latest Episodes</h2>
-				<p class="mt-6 text-ink-muted">
-					The first episodes arrive in 2027. Subscribe on YouTube to be there when they do.
-				</p>
+				<div class="divide-y divide-rule-strong">
+					{#each site.episodes.slice(0, 5) as episode (episode.title)}
+						<EpisodeRow {episode} />
+					{/each}
+				</div>
+				<div class="py-8 text-center">
+					<a
+						href={resolve('/episodes')}
+						class="inline-block rounded-md bg-ink px-4 py-2 font-semibold text-paper"
+					>
+						See All Episodes
+					</a>
+				</div>
 
 				<h2 class="pt-10 text-xl font-semibold md:pt-16 md:text-2xl">Contributors</h2>
 				<div class="flex flex-col gap-5 pt-5">

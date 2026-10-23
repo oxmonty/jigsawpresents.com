@@ -5,5 +5,5 @@
 
 <PageFrame title="About">
 	<p>{site.description}</p>
-	<p class="mt-5 text-sm text-ink-muted">Launching 2027 &bull; YouTube</p>
+	<p class="mt-5 text-sm text-ink-muted">Since 2026 &bull; {site.episodes.length} episodes</p>
 </PageFrame>
