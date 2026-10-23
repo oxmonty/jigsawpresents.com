@@ -24,7 +24,7 @@
 				class="mx-auto h-auto w-[200px] rounded-lg drop-shadow-md md:w-full"
 			/>
 			<h1 class="block px-5 pt-4 text-center text-4xl tracking-tight md:hidden">{site.name}</h1>
-			<div id="about" class="px-5 py-5 md:px-0 md:pb-0">
+			<div class="px-5 py-5 md:px-0 md:pb-0">
 				<p>{site.description}</p>
 				<p class="mt-5 text-sm text-ink-muted">Launching 2027 &bull; YouTube</p>
 			</div>
@@ -36,7 +36,7 @@
 		<div
 			class="grid grid-cols-1 gap-10 px-5 pt-10 md:px-0 xl:grid-cols-[minmax(100px,1fr)_260px] xl:gap-20"
 		>
-			<section id="episodes">
+			<section>
 				<h2 class="text-2xl font-semibold">Latest Episodes</h2>
 				<p class="mt-6 text-ink-muted">
 					The first episodes arrive in 2027. Subscribe on YouTube to be there when they do.
