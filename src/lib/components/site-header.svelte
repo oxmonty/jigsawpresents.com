@@ -5,6 +5,7 @@
 
 	const tabs = [
 		{ href: resolve('/episodes'), label: 'Episodes' },
+		{ href: resolve('/contributors'), label: 'Contributors' },
 		{ href: resolve('/about'), label: 'About' }
 	];
 

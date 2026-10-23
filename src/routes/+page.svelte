@@ -1,4 +1,5 @@
 <script lang="ts">
+	import ContributorCard from '#lib/components/contributor-card.svelte';
 	import { site } from '#lib/site.js';
 </script>
 
@@ -41,6 +42,13 @@
 				<p class="mt-6 text-ink-muted">
 					The first episodes arrive in 2027. Subscribe on YouTube to be there when they do.
 				</p>
+
+				<h2 class="pt-10 text-2xl font-semibold md:pt-16">Contributors</h2>
+				<div class="flex flex-col gap-5 pt-5">
+					{#each site.contributors as contributor (contributor.name)}
+						<ContributorCard {contributor} />
+					{/each}
+				</div>
 			</section>
 
 			<aside class="border-rule-strong pt-2 xl:border-l xl:px-8">
