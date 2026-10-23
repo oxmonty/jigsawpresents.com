@@ -17,7 +17,7 @@
 
 	{@render children()}
 
-	<footer class="border-t border-rule bg-band p-12 text-center text-sm text-ink-muted">
+	<footer class="border-t border-rule bg-band p-12 text-center text-xs text-ink-muted">
 		&copy; {new Date().getFullYear()}
 		{site.name}
 	</footer>

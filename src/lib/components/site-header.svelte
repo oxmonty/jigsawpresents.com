@@ -22,7 +22,9 @@
 				<img src="/logo.webp" alt="" width="40" height="40" class="rounded-full" />
 				{site.name}
 			</a>
-			<ul class="hidden items-center gap-6 font-medium min-[900px]:flex lg:gap-10">
+			<ul
+				class="hidden items-center gap-6 text-sm font-medium min-[900px]:flex lg:gap-10 lg:text-base"
+			>
 				{#each tabs as tab (tab.href)}
 					<li>
 						<a
@@ -40,7 +42,7 @@
 			href={site.youtube}
 			target="_blank"
 			rel="noopener noreferrer"
-			class="rounded-md bg-ink px-4 py-2 text-sm font-bold whitespace-nowrap text-paper lg:text-base"
+			class="rounded-md bg-ink px-4 py-2 text-sm font-semibold whitespace-nowrap text-paper lg:text-base"
 		>
 			+ Subscribe
 		</a>

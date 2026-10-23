@@ -18,8 +18,9 @@
 		class="size-20 shrink-0 rounded-full bg-band object-cover"
 	/>
 	<div>
-		<p class="text-lg font-bold">{contributor.name}</p>
-		<span class="mt-1 inline-block rounded-full bg-rule-strong px-2.5 py-0.5 text-sm"
+		<p class="text-lg font-semibold">{contributor.name}</p>
+		<span
+			class="mt-1 inline-block rounded-full bg-rule-strong px-2.5 py-1 text-xs font-semibold text-ink-soft"
 			>{contributor.role}</span
 		>
 	</div>

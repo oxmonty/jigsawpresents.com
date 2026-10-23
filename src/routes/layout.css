@@ -4,6 +4,7 @@
 	--paper: #ffffff;
 	--ink: #000000;
 	--ink-muted: #4d4d4f;
+	--ink-soft: #636466;
 	--band: #fafafa;
 	--rule: #f4f4f4;
 	--rule-strong: #e5e7eb;
@@ -23,6 +24,7 @@
 	--color-paper: var(--paper);
 	--color-ink: var(--ink);
 	--color-ink-muted: var(--ink-muted);
+	--color-ink-soft: var(--ink-soft);
 	--color-band: var(--band);
 	--color-rule: var(--rule);
 	--color-rule-strong: var(--rule-strong);

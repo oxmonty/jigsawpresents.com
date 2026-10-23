@@ -38,12 +38,12 @@
 			class="grid grid-cols-1 gap-10 px-5 pt-10 md:px-0 xl:grid-cols-[minmax(100px,1fr)_260px] xl:gap-20"
 		>
 			<section>
-				<h2 class="text-2xl font-semibold">Latest Episodes</h2>
+				<h2 class="text-xl font-semibold md:text-2xl">Latest Episodes</h2>
 				<p class="mt-6 text-ink-muted">
 					The first episodes arrive in 2027. Subscribe on YouTube to be there when they do.
 				</p>
 
-				<h2 class="pt-10 text-2xl font-semibold md:pt-16">Contributors</h2>
+				<h2 class="pt-10 text-xl font-semibold md:pt-16 md:text-2xl">Contributors</h2>
 				<div class="flex flex-col gap-5 pt-5">
 					{#each site.contributors as contributor (contributor.name)}
 						<ContributorCard {contributor} />
@@ -52,7 +52,7 @@
 			</section>
 
 			<aside class="border-rule-strong pt-2 xl:border-l xl:px-8">
-				<h2 class="font-semibold">Follow</h2>
+				<h2 class="text-xl font-semibold">Follow</h2>
 				<a
 					href={site.youtube}
 					target="_blank"
