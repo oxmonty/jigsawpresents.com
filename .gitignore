@@ -21,3 +21,21 @@ Thumbs.db
 # Vite
 vite.config.js.timestamp-*
 vite.config.ts.timestamp-*
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Logs and caches
+*.log
+.cache/
+*.tsbuildinfo
+
+# Build and test output
+/dist/
+/coverage/
+/playwright-report/
+/test-results/
