@@ -1,4 +1,7 @@
-# jigsawpresents.com
+<h1>
+  <img alt="jigsawpresents.com icon" src="./assets/icon.svg" width="70" valign="middle">
+  &nbsp;jigsawpresents.com
+</h1>
 
 Site for Jigsaw Presents. SvelteKit, styled with Tailwind.
 
