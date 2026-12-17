@@ -1,4 +1,7 @@
 <script lang="ts">
+	import icon from '../../assets/icon.svg?inline';
+
+	const localVideo = import.meta.env.DEV && import.meta.env.VITE_LOCAL_VIDEO;
 	const name = 'Jigsaw Presents';
 	const title = 'Jigsaw Presents · Film, Music, Games and Culture';
 	const description =
@@ -41,15 +44,53 @@
 </svelte:head>
 
 <main
-	class="flex min-h-dvh flex-col items-center justify-center bg-paper px-4 text-center font-sans text-ink"
+	class="mx-auto flex min-h-dvh max-w-xl flex-col items-start justify-center bg-paper px-4 py-10 font-sans text-ink"
 >
-	<h1 class="text-2xl font-medium tracking-tight">{name}</h1>
-	<p class="mt-3 max-w-md leading-relaxed text-balance">{description}</p>
+	<h1
+		class="flex items-center gap-[0.4em] text-[min(8vw,2.25rem)] leading-none font-medium tracking-tight"
+	>
+		<img src={icon} alt="" width="70" height="70" class="size-[min(12.3vw,70px)] shrink-0" />
+		{name}
+	</h1>
+	{#if localVideo}
+		<video
+			src={localVideo}
+			aria-label="Solar eruption filmed by NASA’s Solar Dynamics Observatory"
+			autoplay
+			muted
+			loop
+			playsinline
+			controls
+			class="mt-6 aspect-video w-full"
+		></video>
+	{:else}
+		<img
+			src="/jigsaw-presents.png"
+			alt="Jigsaw Presents video coming soon"
+			width="2126"
+			height="1335"
+			class="mt-6 aspect-video w-full border border-ink/10 object-cover"
+		/>
+	{/if}
+	<p class="mt-6 leading-relaxed">{description}</p>
+	<hr
+		class="mt-6 h-[2px] w-full border-0 bg-[radial-gradient(circle,currentColor_1px,transparent_1px)] bg-size-[8px_2px] text-ink/30"
+	/>
+	{#if import.meta.env.DEV}
+		<ol
+			aria-label="Video titles"
+			class="mt-6 list-decimal space-y-3 pl-6 font-medium marker:text-ink/50"
+		>
+			<li>Needle drops — how one song can rewrite a scene</li>
+			<li>Dublin, 1991 — the year the city found its sound</li>
+			<li>Why every trailer sounds the same</li>
+		</ol>
+	{/if}
 	<a
 		href={youtube}
 		target="_blank"
 		rel="noopener noreferrer"
-		class="mt-6 underline underline-offset-4 hover:no-underline"
+		class="mt-6 font-medium hover:opacity-70"
 	>
 		YouTube<span aria-hidden="true">&#8599;</span>
 	</a>
