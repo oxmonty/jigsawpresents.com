@@ -1,5 +1,5 @@
 <h1>
-  <img alt="jigsawpresents.com icon" src="./assets/icon.svg" width="70" valign="middle">
+  <img alt="jigsawpresents.com icon" src="./static/icon.svg" width="70" valign="middle">
   &nbsp;jigsawpresents.com
 </h1>
 

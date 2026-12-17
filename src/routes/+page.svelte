@@ -1,6 +1,4 @@
 <script lang="ts">
-	import icon from '../../assets/icon.svg?inline';
-
 	const localVideo = import.meta.env.DEV && import.meta.env.VITE_LOCAL_VIDEO;
 	const name = 'Jigsaw Presents';
 	const title = 'Jigsaw Presents · Film, Music, Games and Culture';
@@ -49,7 +47,7 @@
 	<h1
 		class="flex items-center gap-[0.4em] text-[min(8vw,2.25rem)] leading-none font-medium tracking-tight"
 	>
-		<img src={icon} alt="" width="70" height="70" class="size-[min(12.3vw,70px)] shrink-0" />
+		<img src="/icon.svg" alt="" width="70" height="70" class="size-[min(12.3vw,70px)] shrink-0" />
 		{name}
 	</h1>
 	{#if localVideo}
