@@ -1,8 +1,11 @@
 <script lang="ts">
+	import { injectAnalytics } from '@vercel/analytics/sveltekit';
 	import './layout.css';
 	import type { LayoutProps } from './$types';
 
 	let { children }: LayoutProps = $props();
+
+	injectAnalytics();
 </script>
 
 <svelte:head>
