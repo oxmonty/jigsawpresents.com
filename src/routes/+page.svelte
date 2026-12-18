@@ -3,7 +3,7 @@
 	const name = 'Jigsaw Presents';
 	const title = 'Jigsaw Presents · Film, Music, Games and Culture';
 	const description =
-		'An audio-first production exploring the curious stories and hidden artistry behind film, music, games, and culture. Coming in 2027.';
+		'An audio-first production exploring the curious stories and hidden artistry behind film, music, games, and culture';
 	const youtube = 'https://www.youtube.com/channel/UCx8iHEGQMyeInLgPQ81-EJA?sub_confirmation=1';
 	const origin = 'https://jigsawpresents.com';
 	const canonical = origin + '/';
@@ -70,7 +70,7 @@
 			class="mt-6 aspect-video w-full border border-ink/10 object-cover"
 		/>
 	{/if}
-	<p class="mt-6 leading-relaxed">{description}</p>
+	<p class="mt-6 leading-relaxed">{description}. Coming in 2027.</p>
 	<hr
 		class="mt-6 h-[2px] w-full border-0 bg-[radial-gradient(circle,currentColor_1px,transparent_1px)] bg-size-[8px_2px] text-ink/30"
 	/>
